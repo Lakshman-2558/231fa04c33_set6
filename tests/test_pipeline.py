@@ -1,10 +1,13 @@
 import os
+import sys
 
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 
-from pipeline import preprocess_data, train_model
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from pipeline import preprocess_data, train_model  # noqa: E402
 
 
 def get_test_df() -> pd.DataFrame:
@@ -58,3 +61,8 @@ def test_model_performance_validation():
     f1 = f1_score(y_test, preds, average="weighted", zero_division=0)
     assert acc >= 0.70, f"Accuracy {acc:.2f} below threshold 0.70"
     assert f1 >= 0.70, f"F1-score {f1:.2f} below threshold 0.70"
+
+
+if __name__ == "__main__":
+    import pytest
+    raise SystemExit(pytest.main([__file__, "-v"]))
