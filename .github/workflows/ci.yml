@@ -1,0 +1,26 @@
+name: Network traffic ML pipeline
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate-train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt pytest
+      - name: Validate Python syntax
+        run: python -m compileall -q traffic_ml tests
+      - name: Validate code and preprocessing/model training
+        run: python -m pytest -q
+      - name: Run pipeline and enforce model performance
+        run: python -m traffic_ml.pipeline --data data/set6_network_traffic.csv --output artifacts --min-f1 0.30

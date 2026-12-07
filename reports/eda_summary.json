@@ -1,0 +1,143 @@
+{
+  "shape": [
+    700,
+    8
+  ],
+  "dtypes": {
+    "connection_duration_sec": "float64",
+    "bytes_transferred": "float64",
+    "packet_count": "int64",
+    "failed_login_attempts": "int64",
+    "service_port": "object",
+    "protocol": "object",
+    "source_reputation_score": "float64",
+    "traffic_label": "object"
+  },
+  "summary_statistics": {
+    "count": {
+      "connection_duration_sec": 700.0,
+      "bytes_transferred": 700.0,
+      "packet_count": 700.0,
+      "failed_login_attempts": 700.0,
+      "service_port": 700,
+      "protocol": 700,
+      "source_reputation_score": 700.0,
+      "traffic_label": 700
+    },
+    "unique": {
+      "connection_duration_sec": null,
+      "bytes_transferred": null,
+      "packet_count": null,
+      "failed_login_attempts": null,
+      "service_port": 5,
+      "protocol": 3,
+      "source_reputation_score": null,
+      "traffic_label": 2
+    },
+    "top": {
+      "connection_duration_sec": null,
+      "bytes_transferred": null,
+      "packet_count": null,
+      "failed_login_attempts": null,
+      "service_port": "https",
+      "protocol": "tcp",
+      "source_reputation_score": null,
+      "traffic_label": "normal"
+    },
+    "freq": {
+      "connection_duration_sec": null,
+      "bytes_transferred": null,
+      "packet_count": null,
+      "failed_login_attempts": null,
+      "service_port": 231,
+      "protocol": 493,
+      "source_reputation_score": null,
+      "traffic_label": 609
+    },
+    "mean": {
+      "connection_duration_sec": 1.9871571429,
+      "bytes_transferred": 5829.11,
+      "packet_count": 31.06,
+      "failed_login_attempts": 1.1728571429,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 48.8797142857,
+      "traffic_label": null
+    },
+    "std": {
+      "connection_duration_sec": 2.0832942861,
+      "bytes_transferred": 9120.7043503368,
+      "packet_count": 5.2648699422,
+      "failed_login_attempts": 1.0591141909,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 28.3574564969,
+      "traffic_label": null
+    },
+    "min": {
+      "connection_duration_sec": 0.01,
+      "bytes_transferred": 100.0,
+      "packet_count": 16.0,
+      "failed_login_attempts": 0.0,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 0.1,
+      "traffic_label": null
+    },
+    "25%": {
+      "connection_duration_sec": 0.6,
+      "bytes_transferred": 1436.0,
+      "packet_count": 28.0,
+      "failed_login_attempts": 0.0,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 25.5,
+      "traffic_label": null
+    },
+    "50%": {
+      "connection_duration_sec": 1.335,
+      "bytes_transferred": 3086.5,
+      "packet_count": 31.0,
+      "failed_login_attempts": 1.0,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 48.95,
+      "traffic_label": null
+    },
+    "75%": {
+      "connection_duration_sec": 2.6325,
+      "bytes_transferred": 6793.0,
+      "packet_count": 35.0,
+      "failed_login_attempts": 2.0,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 72.35,
+      "traffic_label": null
+    },
+    "max": {
+      "connection_duration_sec": 17.09,
+      "bytes_transferred": 111181.0,
+      "packet_count": 50.0,
+      "failed_login_attempts": 6.0,
+      "service_port": null,
+      "protocol": null,
+      "source_reputation_score": 99.9,
+      "traffic_label": null
+    }
+  },
+  "missing_values": {
+    "connection_duration_sec": 0,
+    "bytes_transferred": 0,
+    "packet_count": 0,
+    "failed_login_attempts": 0,
+    "service_port": 0,
+    "protocol": 0,
+    "source_reputation_score": 0,
+    "traffic_label": 0
+  },
+  "duplicate_records": 0,
+  "traffic_label_distribution": {
+    "normal": 609,
+    "suspicious": 91
+  }
+}

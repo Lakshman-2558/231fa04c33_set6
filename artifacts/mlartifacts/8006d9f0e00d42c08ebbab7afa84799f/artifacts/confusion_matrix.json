@@ -1,0 +1,16 @@
+{
+  "labels": [
+    "normal",
+    "suspicious"
+  ],
+  "matrix": [
+    [
+      122,
+      0
+    ],
+    [
+      18,
+      0
+    ]
+  ]
+}
